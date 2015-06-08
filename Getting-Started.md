@@ -65,3 +65,21 @@ Add this code to the program.cs file
         Console.ReadLine();
     }
 ````
+
+### Enabling Tracing output (Recommended)
+Add the following to your app.config file to see detailed messaging about what is happening.
+
+```` 
+<configuration>
+   <system.diagnostics>
+    <sources> 
+      <source name="ABus" switchValue="All">
+        <listeners>
+          <add name="Console" type="ABus.ColorConsoleTraceListener, ABus" />
+        </listeners>
+      </source>
+    </sources>
+  </system.diagnostics>
+</configuration>
+````
+
